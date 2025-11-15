@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Dark + lime aura helpers */
+.aura-lime { box-shadow: 0 0 20px rgba(180,255,57,0.15); }
